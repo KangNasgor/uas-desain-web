@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | UPT Perpustakaan UNJ</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="logo"><i class="icon lg"
+            aria-hidden="true">local_library</i></span><span><strong>Perpustakaan</strong><small>UPT UNJ KAMPUS
+            A</small></span></a>
+      <div class="card profile"><span class="avatar"><i class="icon "
+            aria-hidden="true">person</i></span><span><b>Panji</b> <span class="badge mint">Mhs</span><br>PTIK
+          UNJ</span></div>
+      <nav class="side-nav">
+        <a class=active href="dashboard.html"><i class="icon " aria-hidden="true">grid_view</i> Dashboard</a>
+        <a href="#"><i class="icon " aria-hidden="true">menu_book</i> Pinjaman Aktif<span class="count">2</span></a>
+        <a href="#"><i class="icon " aria-hidden="true">history</i> Riwayat Pinjam</a>
+        <a href="#"><i class="icon " aria-hidden="true">notifications_active</i> Pengaturan Notifikasi</a>
+      </nav>
+      <div class="side-foot">
+        <a href="#"><i class="icon " aria-hidden="true">help</i> Pusat Bantuan</a>
+        <a class="out" href="#"><i class="icon " aria-hidden="true">logout</i> Log out</a>
+      </div>
+    </aside>
+    <div class="content">
+      <header class="topbar">
+        <label class="search"><i class="icon lg" aria-hidden="true">search</i><input
+            placeholder="Cari katalog OPAC (Judul, Pengarang, ISBN)..."></label>
+        <span class="chip push"><i class="icon lg" aria-hidden="true">schedule</i> Gedung: 08.00 - 18.00 WIB</span>
+        <span class="chip ok"><i class="dot"></i> SSO UNJ Aktif</span>
+        <button class="bell" aria-label="Notifikasi"><i class="icon lg" aria-hidden="true">notifications</i></button>
+        <span class="avatar sm"><i class="icon " aria-hidden="true">person</i></span>
+      </header>
+      <main>
+        <section class="card welcome">
+          <div>
+            <p class="tags"><span class="tag mint"><i class="dot"></i> NIM: 1515620042 • S1 PTIK</span><span
+                class="tag lav"><i class="icon sm" aria-hidden="true">verified</i> Sirkulasi Bebas Blokir</span></p>
+            <h1>Selamat Datang kembali, Panji 👋</h1>
+            <p>Status Keanggotaan: <b class="green">Aktif Semester Ganjil 2025/2026</b>. Anda bebas tanggungan denda
+              sirkulasi di seluruh unit UPT Perpustakaan Kampus A, Rawamangun.</p>
+          </div>
+          <div class="actions"><a class="btn soft" href="#"><i class="icon " aria-hidden="true">bookmark_added</i>
+              Riwayat Baca</a><a class="btn" href="#"><i class="icon " aria-hidden="true">autorenew</i> Perpanjang
+              Pinjaman</a></div>
+        </section>
+        <section class="card reminder">
+          <span class="ico"><i class="icon lg" aria-hidden="true">chat</i></span>
+          <div class="body">
+            <h3>Pengingat Pengembalian WhatsApp Aktif ke <code>+62 812-9421-7890</code></h3>
+            <span class="badge mint"><i class="icon sm" aria-hidden="true">link</i> Terkoneksi ke Siakad</span>
+            <p>Notifikasi jadwal pengembalian otomatis dikirimkan langsung ke WhatsApp Anda 2 hari sebelum masa pinjam
+              berakhir untuk mencegah denda keterlambatan sirkulasi.</p>
+          </div>
+          <label class="switch"><input type="checkbox" checked> Ingatkan H-2 via WA</label>
+          <button aria-label="Tutup"><i class="icon lg" aria-hidden="true">close</i></button>
+        </section>
+        <section class="stats">
+          <article class="card stat">
+            <div class="stat-main">
+              <div class="top"><span class="label">Buku sedang dipinjam</span><span class="box mint"><i class="icon lg"
+                    aria-hidden="true">menu_book</i></span></div>
+              <p><span class="big">2</span> / 3 Buku Aktif</p>
+            </div>
+            <p class="stat-foot"><i class="dot"></i> 1 sisa kuota pinjam tersedia <a class="link" href="#">Cari Koleksi
+                <i class="icon sm" aria-hidden="true">arrow_forward</i></a></p>
+          </article>
+          <article class="card stat">
+            <div class="stat-main">
+              <div class="top"><span class="label">Reservasi fisik aktif</span><span class="badge peach hold"><i
+                    class="dot"></i> Hold Aktif</span><span class="box peach"><i class="icon lg"
+                    aria-hidden="true">hourglass_top</i></span></div>
+              <h3 class="mid">1 Buku</h3>
+              <p class="name">Metodologi Penelitian Pendidikan</p>
+              <p class="loc"><i class="icon sm" aria-hidden="true">location_on</i> Meja Sirkulasi Lt. 1 Gedung A</p>
+            </div>
+            <p class="stat-foot warm"><i class="icon " aria-hidden="true">timer</i> Sisa 45 Menit (Batas 15:30 WIB) <a
+                class="btn brown" href="#">Detail Rak</a></p>
+          </article>
+          <article class="card stat">
+            <div class="stat-main">
+              <div class="top"><span class="label">Bebas pustaka &amp; denda</span><span class="box lav"><i
+                    class="icon lg" aria-hidden="true">verified_user</i></span></div>
+              <p><span class="big">Rp 0</span> <span class="badge mint"><i class="icon sm"
+                    aria-hidden="true">check_circle</i> Aman</span></p>
+            </div>
+          </article>
+        </section>
+        <section class="list">
+          <div class="list-head">
+            <h2>Daftar Pinjaman Aktif</h2><span class="count-pill">2 Koleksi</span>
+            <a class="policy" href="#"><i class="icon " aria-hidden="true">info</i><span>Lihat Kebijakan &amp; Ketentuan
+                Perpanjangan</span><i class="icon " aria-hidden="true">arrow_forward</i></a>
+          </div>
+          <article class="card loan">
+            <div class="cover green"><span class="cover-tag">TEK-005</span><i class="icon "
+                aria-hidden="true">menu_book</i>
+              <div class="cover-body">
+                <h4>Rekayasa<br>Perangkat Lunak</h4><small>Pendekatan Praktisi (Edisi 7)</small>
+              </div>
+              <p>Roger S. Pressman</p>
+            </div>
+            <div class="loan-info">
+              <p class="ids"><code>005.1 PRE r</code> Barcode: UNJ-2023-04192</p>
+              <p class="status soon"><i class="icon sm" aria-hidden="true">schedule</i> Sisa 3 Hari Lagi</p>
+              <h3>Rekayasa Perangkat Lunak: Pendekatan Praktisi</h3>
+              <p class="meta">Pengarang: <b>Roger S. Pressman, Ph.D.</b> • Penerbit: McGraw-Hill / Andi Publisher (2012)
+              </p>
+              <div class="dates">
+                <div class=""><span class="label">TANGGAL PINJAM</span><b>10 Okt 2025</b></div>
+                <div class="due"><span class="label">JATUH TEMPO</span><b>24 Okt 2025</b></div>
+                <div class="sm"><span class="label">LOKASI ASAL RAK</span><b>Rak 12B - Ilmu Komputer</b></div>
+              </div>
+              <a class="btn" href="#"><i class="icon " aria-hidden="true">update</i> Perpanjang Online (+7 Hari)</a>
+            </div>
+          </article>
+          <article class="card loan">
+            <div class="cover navy"><span class="cover-tag">NET-004</span><i class="icon "
+                aria-hidden="true">account_tree</i>
+              <div class="cover-body">
+                <h4>Computer<br>Networks</h4><small>Jaringan Komputer Modern</small>
+              </div>
+              <p>Andrew S. Tanenbaum</p>
+            </div>
+            <div class="loan-info">
+              <p class="ids"><code>004.6 TAN d</code> Barcode: UNJ-2023-02118</p>
+              <p class="status late"><i class="icon sm" aria-hidden="true">warning</i> Jatuh Tempo Hari Ini (16.00 WIB)
+              </p>
+              <h3>Dasar Jaringan Komputer (Computer Networks Edisi 5)</h3>
+              <p class="meta">Pengarang: <b>Andrew S. Tanenbaum &amp; David J. Wetherall</b> • Pearson Prentice Hall</p>
+              <div class="dates">
+                <div class=""><span class="label">TANGGAL PINJAM</span><b>03 Okt 2025</b></div>
+                <div class="late"><span class="label">WAJIB KEMBALI</span><b>Hari ini, 16.00 WIB</b></div>
+                <div class="sm"><span class="label">STATUS PERPANJANGAN</span><b>Telah dipakai (0/1 sisa)</b></div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+
+</html>
